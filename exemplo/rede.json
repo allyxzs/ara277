@@ -1,0 +1,32 @@
+{
+  "negocios": [
+    {
+      "nome": "Mercado da Esquina",
+      "categoria": "mercado",
+      "bairro": "Centro",
+      "publico": "famílias",
+      "alcance": 700,
+      "oferece": "vitrine e cartazes",
+      "procura": "flores para mesas",
+      "token": "token-ficticio-nao-usar-123"
+    },
+    {
+      "nome": "Florista Pétala",
+      "categoria": "flores",
+      "bairro": "Centro",
+      "publico": "famílias e casais",
+      "alcance": 340,
+      "oferece": "flores para mesas",
+      "procura": "vitrine"
+    },
+    {
+      "nome": "Foto Lume",
+      "categoria": "fotografia",
+      "bairro": "Vila Nova",
+      "publico": "lojistas e famílias",
+      "alcance": 410,
+      "oferece": "fotos de produtos",
+      "procura": "cartazes"
+    }
+  ]
+}
